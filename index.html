@@ -187,8 +187,8 @@ function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&l
 document.getElementById('reset').onclick=()=>{document.getElementById('search').value='';category.value='';program.value='';document.querySelectorAll('.pill').forEach((p,i)=>p.classList.toggle('active',i===0));render()};
 
 render();
-const SUPABASE_URL = ""; // Add your Supabase project URL when ready.
-const SUPABASE_ANON_KEY = ""; // Add your Supabase anon/public key when ready.
+const SUPABASE_URL = "https://tjoidzbrxrrkprjwkzvy.supabase.co/rest/v1/"; // Add your Supabase project URL when ready.
+const SUPABASE_ANON_KEY = "sb_publishable_bkc9VWzSrC-XDCyFEFkkWQ_Oi0tyxc6"; // Add your Supabase anon/public key when ready.
 document.getElementById("gateForm").addEventListener("submit", async e => {
   e.preventDefault();
   const f = new FormData(e.target);
